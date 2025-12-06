@@ -1,0 +1,239 @@
+.liked-videos-container {
+  max-width: calc(100vw - 280px); /* Account for sidebar + padding */
+  margin: 0 auto;
+  padding: 80px 20px 20px 20px;
+  background-color: #0f0f0f;
+  min-height: 100vh;
+  color: #fff;
+  margin-left: 240px; /* Account for fixed sidebar */
+  box-sizing: border-box;
+}
+
+.liked-videos-header {
+  margin-bottom: 30px;
+  padding: 20px 0;
+  border-bottom: 1px solid #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.refresh-btn {
+  background: #065fd4;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.refresh-btn:hover:not(:disabled) {
+  background: #0056b3;
+}
+
+.refresh-btn:disabled {
+  background: #666;
+  cursor: not-allowed;
+}
+
+.liked-videos-header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  color: #fff;
+}
+
+.liked-videos-header p {
+  color: #aaa;
+  margin: 0;
+  font-size: 14px;
+}
+
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+  color: #aaa;
+  font-size: 16px;
+}
+
+.not-logged-in {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.not-logged-in h2 {
+  font-size: 24px;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.signin-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: linear-gradient(145deg, #1c62b9, #2a7bd6);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.signin-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(28, 98, 185, 0.3);
+}
+
+.no-liked-videos {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.no-liked-videos h2 {
+  font-size: 24px;
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.no-liked-videos p {
+  color: #aaa;
+  margin-bottom: 24px;
+  font-size: 16px;
+}
+
+.browse-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: linear-gradient(145deg, #303030, #404040);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.browse-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.liked-videos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.liked-video-item {
+  background: linear-gradient(145deg, #1a1a1a, #212121);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: 1px solid #333;
+}
+
+.liked-video-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  border-color: #444;
+}
+
+.video-link {
+  display: flex;
+  text-decoration: none;
+  color: inherit;
+  padding: 16px;
+}
+
+.video-thumbnail {
+  margin-right: 16px;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.video-thumbnail img {
+  width: 120px;
+  height: 68px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.video-duration {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.video-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.video-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+  color: #fff;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.video-channel {
+  color: #aaa;
+  font-size: 13px;
+  margin: 0 0 4px 0;
+  line-height: 1.3;
+}
+
+.video-stats {
+  color: #888;
+  font-size: 12px;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .liked-videos-container {
+    padding: 80px 16px 16px 16px;
+  }
+
+  .liked-videos-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .video-link {
+    padding: 12px;
+  }
+
+  .video-thumbnail img {
+    width: 100px;
+    height: 56px;
+  }
+
+  .video-title {
+    font-size: 13px;
+  }
+
+  .video-channel {
+    font-size: 12px;
+  }
+
+  .video-stats {
+    font-size: 11px;
+  }
+}

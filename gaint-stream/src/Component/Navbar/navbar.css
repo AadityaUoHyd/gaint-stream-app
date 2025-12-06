@@ -1,0 +1,624 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+.navbar{
+    height: 56px;
+    box-sizing: border-box;
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+    top: 0;
+    position: fixed;
+    background-color: black;
+    z-index: 9998;
+}   
+
+.navbar-left{
+    gap: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+}
+.navbarHamberger{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.navbar_giantstreamImg{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    color: white;
+    text-decoration: none;
+}
+.navbar_giantstreamImage{
+    color: red;
+}
+.navbar_utubeTitle{
+    font-size: 20px;
+    word-spacing: 0px;
+    letter-spacing: 0px;
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+
+/* --------- left-navbar Part ends---------------- */
+
+.navbar-middle{
+    display: flex;
+    gap: 10px;
+    width: 50%;
+}
+.navbar_search{
+    width: 80%;
+    max-width: 600px;
+}
+
+.navbar_search .MuiOutlinedInput-root {
+    background-color: #121212;
+    border-radius: 40px;
+    height: 40px;
+    border: 1px solid rgb(58, 57, 57);
+}
+
+.navbar_search .MuiOutlinedInput-root:hover {
+    border-color: rgb(42, 42, 42);
+}
+
+.navbar_search .MuiOutlinedInput-root.Mui-focused {
+    border-color: #1e88e5;
+}
+
+.navbar_search .MuiOutlinedInput-input {
+    color: white;
+    padding: 10px 14px;
+    font-size: 16px;
+}
+
+.navbar_search .MuiOutlinedInput-input::placeholder {
+    color: #aaa;
+    font-size: 16px;
+}
+.navbar_mike{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:rgb(42, 42, 42);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+/* --------------middle navbar section-------------------- */
+
+.navbar-right{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.navbar-right-logo{
+    width: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.navbar-modal{
+    position: absolute;
+    top: 45px;
+    right: 0;
+    width: 200px;
+    z-index: 99999;
+    background-color: #0f0f0f;
+    border: 1px solid #303030;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+}
+.navbar-modal-option{
+    background-color: transparent;
+    padding: 12px 16px;
+    cursor: pointer;
+    color: #ffffff !important;
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.2s;
+    border: none;
+    text-decoration: none;
+    
+    &:hover{
+        background-color: #272727;
+    }
+    
+    span {
+        color: #ffffff !important;
+    }
+}
+
+.navbar-modal-option-logout {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    
+    &:hover{
+        background-color: #dc2626 !important;
+        
+        span {
+            color: #ffffff !important;
+        }
+        
+        .MuiSvgIcon-root {
+            color: #ffffff !important;
+        }
+    }
+    
+    span {
+        color: #ffffff !important;
+    }
+}
+
+/* Mobile Responsive Styles */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 10px 12px;
+        height: 48px;
+    }
+
+    .navbar-left {
+        gap: 8px;
+    }
+
+    .navbarHamberger {
+        width: 32px;
+        height: 32px;
+    }
+
+    .navbar_utubeTitle {
+        font-size: 16px;
+    }
+
+    .navbar_giantstreamImg img {
+        height: 20px;
+        width: 20px;
+    }
+
+    .navbar-middle {
+        width: 40%;
+        gap: 6px;
+    }
+
+    .navbar_search {
+        width: 100%;
+        max-width: none;
+    }
+
+    .navbar_search .MuiOutlinedInput-root {
+        height: 32px;
+        border-radius: 20px;
+    }
+
+    .navbar_search .MuiOutlinedInput-input {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+
+    .navbar_search .MuiOutlinedInput-input::placeholder {
+        font-size: 14px;
+    }
+
+    .navbar_mike {
+        width: 32px;
+        height: 32px;
+        display: none;
+    }
+
+    .navbar-right {
+        gap: 12px;
+    }
+
+    .navbar-right-logo {
+        width: 28px;
+    }
+
+    .navbar-modal {
+        width: 180px;
+        top: 40px;
+        right: -10px;
+    }
+
+    .navbar-modal-option {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        padding: 8px 10px;
+        height: 44px;
+    }
+
+    .navbar-left {
+        gap: 6px;
+    }
+
+    .navbar_utubeTitle {
+        font-size: 14px;
+        display: none;
+    }
+
+    .navbar-middle {
+        width: 50%;
+    }
+
+    .navbar_search .MuiOutlinedInput-root {
+        height: 30px;
+    }
+
+    .navbar_search .MuiOutlinedInput-input {
+        padding: 5px 10px;
+        font-size: 13px;
+    }
+
+    .navbar-right {
+        gap: 8px;
+    }
+
+    .navbar-modal {
+        width: 160px;
+        right: -5px;
+    }
+
+    .navbar-modal-option {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+}
+
+/* Enhanced Mobile Navbar Optimizations */
+@media (max-width: 768px) {
+    /* Improved navbar positioning */
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    }
+    
+    /* Better hamburger menu */
+    .navbarHamberger {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 8px;
+        transition: all 0.2s ease;
+    }
+    
+    .navbarHamberger:hover {
+        background: rgba(255, 255, 255, 0.2);
+        transform: scale(1.05);
+    }
+    
+    .navbarHamberger:active {
+        transform: scale(0.95);
+    }
+    
+    /* Enhanced search bar */
+    .navbar-middle {
+        flex: 1;
+        max-width: 400px;
+        margin: 0 8px;
+    }
+    
+    .navbar_search {
+        width: 100%;
+    }
+    
+    .navbar_search .MuiOutlinedInput-root {
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+    }
+    
+    .navbar_search .MuiOutlinedInput-root:hover {
+        border-color: rgba(255, 255, 255, 0.3);
+        background: rgba(255, 255, 255, 0.15);
+    }
+    
+    .navbar_search .MuiOutlinedInput-root.Mui-focused {
+        border-color: #1e88e5;
+        background: rgba(255, 255, 255, 0.2);
+    }
+    
+    /* Better right section */
+    .navbar-right {
+        gap: 8px;
+        flex-shrink: 0;
+    }
+    
+    .navbar-right-logo {
+        width: 32px;
+        height: 32px;
+        border: 2px solid rgba(255, 255, 255, 0.2);
+        border-radius: 50%;
+        overflow: hidden;
+        transition: all 0.2s ease;
+    }
+    
+    .navbar-right-logo:hover {
+        border-color: rgba(255, 255, 255, 0.4);
+        transform: scale(1.05);
+    }
+    
+    .navbar-right-logo:active {
+        transform: scale(0.95);
+    }
+    
+    /* Enhanced modal */
+    .navbar-modal {
+        background: rgba(15, 15, 15, 0.95);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+        animation: slideDown 0.2s ease-out;
+    }
+    
+    @keyframes slideDown {
+        from {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    .navbar-modal-option {
+        transition: all 0.2s ease;
+        border-radius: 6px;
+        margin: 2px 4px;
+    }
+    
+    .navbar-modal-option:hover {
+        background: rgba(255, 255, 255, 0.1);
+        transform: translateX(4px);
+    }
+    
+    .navbar-modal-option:active {
+        transform: translateX(2px) scale(0.98);
+    }
+}
+
+/* Ultra Mobile (Small screens) */
+@media (max-width: 480px) {
+    .navbar {
+        padding: 8px 10px;
+        height: 44px;
+    }
+    
+    .navbar-left {
+        gap: 6px;
+    }
+    
+    .navbarHamberger {
+        width: 28px;
+        height: 28px;
+    }
+    
+    .navbarHamberger .MuiSvgIcon-root {
+        font-size: 20px;
+    }
+    
+    .navbar_giantstreamImg img {
+        height: 18px;
+        width: 18px;
+    }
+    
+    .navbar-middle {
+        margin: 0 6px;
+        max-width: 200px;
+    }
+    
+    .navbar_search .MuiOutlinedInput-root {
+        height: 30px;
+        border-radius: 15px;
+    }
+    
+    .navbar_search .MuiOutlinedInput-input {
+        padding: 5px 10px;
+        font-size: 13px;
+    }
+    
+    .navbar_search .MuiOutlinedInput-input::placeholder {
+        font-size: 13px;
+    }
+    
+    .navbar-right {
+        gap: 6px;
+    }
+    
+    .navbar-right-logo {
+        width: 28px;
+        height: 28px;
+    }
+    
+    .navbar-modal {
+        width: 140px;
+        right: -8px;
+        top: 38px;
+    }
+    
+    .navbar-modal-option {
+        padding: 6px 8px;
+        font-size: 11px;
+    }
+    
+    .navbar-modal-option .MuiSvgIcon-root {
+        font-size: 16px;
+    }
+}
+
+/* Touch-optimized navbar */
+@media (max-width: 768px) and (hover: none) {
+    .navbarHamberger {
+        min-height: 44px;
+        min-width: 44px;
+    }
+    
+    .navbar-right-logo {
+        min-height: 44px;
+        min-width: 44px;
+    }
+    
+    .navbar-modal-option {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+    }
+    
+    /* Better touch feedback */
+    .navbarHamberger:active {
+        background: rgba(255, 255, 255, 0.3);
+    }
+    
+    .navbar-right-logo:active {
+        border-color: rgba(255, 255, 255, 0.6);
+    }
+}
+
+/* Landscape mobile navbar */
+@media (max-width: 768px) and (orientation: landscape) {
+    .navbar {
+        height: 40px;
+        padding: 6px 8px;
+    }
+    
+    .navbarHamberger {
+        width: 24px;
+        height: 24px;
+    }
+    
+    .navbarHamberger .MuiSvgIcon-root {
+        font-size: 18px;
+    }
+    
+    .navbar_giantstreamImg img {
+        height: 16px;
+        width: 16px;
+    }
+    
+    .navbar_search .MuiOutlinedInput-root {
+        height: 28px;
+        border-radius: 14px;
+    }
+    
+    .navbar_search .MuiOutlinedInput-input {
+        padding: 4px 8px;
+        font-size: 12px;
+    }
+    
+    .navbar-right-logo {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+/* High DPI navbar */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .navbar_giantstreamImg img {
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: crisp-edges;
+    }
+    
+    .navbar-right-logo img {
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: crisp-edges;
+    }
+}
+
+/* Reduced motion navbar */
+@media (max-width: 768px) and (prefers-reduced-motion: reduce) {
+    .navbar {
+        transition: none;
+    }
+    
+    .navbarHamberger,
+    .navbar-right-logo,
+    .navbar-modal-option {
+        transition: none;
+    }
+    
+    .navbar-modal {
+        animation: none;
+    }
+    
+    .navbarHamberger:hover,
+    .navbar-right-logo:hover,
+    .navbar-modal-option:hover {
+        transform: none;
+    }
+}
+
+/* Dark mode navbar enhancements */
+@media (max-width: 768px) and (prefers-color-scheme: dark) {
+    .navbar {
+        background: rgba(0, 0, 0, 0.95);
+    }
+    
+    .navbar_search .MuiOutlinedInput-root {
+        background: rgba(255, 255, 255, 0.05);
+        border-color: rgba(255, 255, 255, 0.1);
+    }
+    
+    .navbar_modal {
+        background: rgba(0, 0, 0, 0.98);
+    }
+}
+
+/* Navbar accessibility */
+@media (max-width: 768px) {
+    .navbarHamberger:focus {
+        outline: 2px solid #fff;
+        outline-offset: 2px;
+    }
+    
+    .navbar-right-logo:focus {
+        outline: 2px solid #fff;
+        outline-offset: 2px;
+    }
+    
+    .navbar-modal-option:focus {
+        outline: 2px solid #fff;
+        outline-offset: 1px;
+    }
+    
+    @media (prefers-contrast: high) {
+        .navbar {
+            border-bottom: 2px solid #fff;
+        }
+        
+        .navbarHamberger,
+        .navbar-right-logo {
+            border: 2px solid #fff;
+        }
+    }
+}

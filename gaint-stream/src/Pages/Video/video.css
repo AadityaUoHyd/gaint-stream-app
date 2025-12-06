@@ -1,0 +1,1621 @@
+.video{
+    background-color: #0f0f0f;
+    margin-top: 56px;
+    display: flex;
+    color: white;
+    padding: 20px;
+}
+
+.video_loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 50vh;
+    padding: 20px;
+}
+
+.video_player_skeleton {
+    width: 100%;
+    max-width: 875px;
+    height: 400px;
+    background: linear-gradient(90deg, #333 25%, #444 50%, #333 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.video_info_skeleton {
+    width: 100%;
+    max-width: 875px;
+    height: 100px;
+    background: linear-gradient(90deg, #333 25%, #444 50%, #333 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+    border-radius: 8px;
+}
+
+@keyframes loading {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+.video_not_found {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 50vh;
+    padding: 40px;
+    text-align: center;
+    color: #fff;
+}
+
+.video_not_found h6 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #ff4444;
+}
+
+.video_not_found p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+.back_home {
+    color: #065fd4;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 10px 20px;
+    border: 1px solid #065fd4;
+    border-radius: 20px;
+    transition: all 0.2s;
+}
+
+.back_home:hover {
+    background-color: #065fd4;
+    color: #fff;
+}
+
+.videoPostSection{
+    width: 100%;
+    max-width: 875px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.youtube_video_player {
+    position: relative;
+    width: 100%;
+    background-color: #000;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.video_player {
+    width: 100%;
+    height: auto;
+    max-height: 70vh;
+    aspect-ratio: 16/9;
+    background-color: #000;
+    border-radius: 12px;
+}
+
+.video_error_placeholder {
+    width: 100%;
+    aspect-ratio: 16/9;
+    background-color: #000;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+}
+
+.error_message {
+    padding: 20px;
+}
+
+.error_message h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #ff4444;
+}
+
+.error_message p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+.video_info_debug {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 8px;
+    text-align: left;
+    font-size: 12px;
+    color: #aaa;
+}
+
+.video_info_debug p {
+    margin: 5px 0;
+}
+
+.video_info_debug strong {
+    color: #fff;
+}
+
+.video_giantstreamAbout{
+    display: flex;
+    flex-direction: column;
+
+}
+.video_uTubeTitle{
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.3;
+    margin-bottom: 12px;
+    font-family: 'Roboto', Arial, sans-serif;
+}
+
+.video_header_section {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.video_title_section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.video_uTubeTitle {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.3;
+    font-family: 'Roboto', Arial, sans-serif;
+    color: #fff;
+}
+
+.channel_name_small {
+    font-size: 14px;
+    color: #606060;
+    font-weight: 500;
+}
+
+.video_stats_small {
+    font-size: 14px;
+    color: #606060;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.channel_avatar_link {
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.channel_avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.giantstream_video_likeBlock{
+    display: flex;
+    gap: 0;
+    background-color: #272727;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.giantstream_video_likeBlock .MuiIconButton-root {
+    border-radius: 0;
+    color: #fff;
+    padding: 8px 16px;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.giantstream_video_likeBlock .MuiIconButton-root:hover {
+    background-color: #3f3f3f;
+}
+
+.giantstream_video_likeBlock .MuiIconButton-root span {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.giantstream_video_likeBlock_Like{
+
+    display: flex;
+    gap: 10px;
+    
+}
+
+.giantstream_video_likeBlock_NoOfLikes{
+    font-weight: 500;
+}
+
+.giantstreamVideoDivider{
+    width: 0px;
+    height: 20px;
+    border: 1px solid;
+}
+
+.giantstream_video_About{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background-color: #a5a5a538;
+    width: 100%;
+    border-radius: 10px;
+    padding: 12px;
+    font-weight: 500;
+    font-size: 14px;
+    gap: 10px;
+    margin-top: 10px;
+    box-sizing: border-box;
+}
+
+.video_metadata {
+    margin-bottom: 16px;
+}
+
+.video_stats_line {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    color: #aaa;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.video_description_toggle {
+    margin-top: 16px;
+}
+
+.description_toggle_btn {
+    background: none;
+    border: none;
+    color: #065fd4;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 0;
+}
+
+.description_toggle_btn:hover {
+    text-decoration: underline;
+}
+
+
+.giantstreamCommentSection{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+.giantstreamCommentSectionTitle{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.giantstreamSelfComment{
+    display: flex;
+    margin-top: 10px;
+    gap: 10px;
+}
+.video_giantstreamSelfCommentProfile{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+.addAComment{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+}
+.addAcommentInput{
+    width: 100%;
+    background-color: black;
+    color: white;
+    height: 35px;
+    border: none;
+    font-size: 16px;
+    border-bottom: 1px solid gray;
+    &:focus{
+        outline: none;
+    }
+    &::placeholder{
+        font-size: 16px;
+    }
+}
+
+.cancelSubmitComment{
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 10px;
+}
+.cancelComment{
+    padding: 8px 16px;
+    border-radius: 18px;
+    border: 1px solid;
+    cursor: pointer;
+    &:hover{
+        background-color: white;
+        color: black;
+    }
+}
+
+.giantstreamOthersComments{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.others_commentSection{
+    display: flex;
+    flex-direction: column;
+}
+.others_commentSectionHeader{
+    display: flex;
+    gap: 10px;
+}
+
+
+.channelName_comment{
+    font-size: 14px;
+    font-weight: 500;
+}
+.commentTimingOthers{
+    font-size: 14px;
+    color: #AAAAAA;
+}
+.otherCommentSectionComment{
+    margin-top: 10px;
+}
+
+
+
+
+/* ------------------------------------ */
+.videoSuggestions{
+    width: 100%;
+    max-width: 406px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.videoSuggestionsBlock{
+    display: flex;
+    gap: 12px;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+    transition: opacity 0.2s;
+}
+
+.videoSuggestionsBlock:hover {
+    opacity: 0.8;
+}
+.video_suggetion_thumbnail{
+    width: 168px;
+    height: 94px;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    background-color: #272727;
+}
+.video_suggetion_thumbnail_img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.video_suggetions_About{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+.video_suggetions_About_title{
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.3;
+    margin-bottom: 4px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.video_suggetions_About_Profile{
+    color: #aaa;
+    font-size: 12px;
+    line-height: 1.3;
+}
+
+.suggestions_title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #fff;
+}
+
+.suggestion_duration {
+    position: absolute;
+    bottom: 4px;
+    right: 4px;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.video_loading {
+    display: flex;
+    gap: 24px;
+    padding: 20px;
+    justify-content: center;
+}
+
+.video_player_skeleton {
+    width: 100%;
+    max-width: 875px;
+    height: 480px;
+    background-color: #272727;
+    border-radius: 12px;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+.video_info_skeleton {
+    width: 100%;
+    max-width: 875px;
+    height: 200px;
+    background-color: #272727;
+    border-radius: 12px;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+.video_not_found {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 400px;
+    gap: 16px;
+}
+
+.back_home {
+    padding: 8px 16px;
+    background-color: #fff;
+    color: #0f0f0f;
+    text-decoration: none;
+    border-radius: 18px;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+.back_home:hover {
+    opacity: 0.8;
+}
+
+.no_suggestions {
+    padding: 20px;
+    text-align: center;
+    color: #aaa;
+}
+
+@keyframes pulse {
+    0% { opacity: 0.6; }
+    50% { opacity: 0.8; }
+    100% { opacity: 0.6; }
+}
+
+@media (max-width: 1024px) {
+    .video {
+        flex-direction: column;
+        align-items: center;
+        padding: 16px;
+    }
+    
+    .videoPostSection {
+        max-width: 100%;
+        width: 100%;
+    }
+    
+    .videoSuggestions {
+        max-width: 875px;
+        width: 100%;
+    }
+    
+    .video_suggetion_thumbnail {
+        width: 240px;
+        height: 135px;
+    }
+    
+    /* Make comment section full width */
+    .giantstreamCommentSection {
+        width: 100%;
+        max-width: 100%;
+        margin: 16px 0;
+        padding: 0 8px;
+    }
+    
+    .youtube-comments-list {
+        width: 100%;
+        max-width: 100%;
+        margin: 16px 0;
+        padding: 0 8px;
+    }
+}
+
+@media (max-width: 768px) {
+    .video {
+        flex-direction: column;
+        padding: 12px;
+        gap: 16px;
+    }
+    
+    .videoPostSection {
+        max-width: 100%;
+        width: 100%;
+    }
+    
+    .videoSuggestions {
+        max-width: 100%;
+        width: 100%;
+    }
+    
+    .video_giantstream_video {
+        aspect-ratio: 16/9;
+    }
+    
+    .video_suggetion_thumbnail {
+        width: 168px;
+        height: 94px;
+    }
+    
+    /* Make comment section full width */
+    .giantstreamCommentSection {
+        width: 100%;
+        max-width: 100%;
+        margin: 12px 0;
+        padding: 0 4px;
+    }
+    
+    .youtube-comments-list {
+        width: 100%;
+        max-width: 100%;
+        margin: 12px 0;
+        padding: 0 4px;
+    }
+    
+    .giantstream_video_likeBlock .MuiIconButton-root {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+    
+    .giantstream_video_likeBlock .MuiIconButton-root span {
+        font-size: 13px;
+    }
+}
+
+/* YouTube Comment Styles */
+.youtube-comments-list {
+    margin-top: 20px;
+}
+
+.youtube-comment-item {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding: 12px;
+    background: #1a1a1a;
+    border-radius: 8px;
+}
+
+.youtube-comment-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.youtube-comment-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.youtube-comment-header {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.youtube-comment-author {
+    font-weight: 600;
+    font-size: 14px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.youtube-comment-author:hover {
+    color: #065fd4;
+}
+
+.youtube-comment-time {
+    font-size: 12px;
+    color: #aaa;
+}
+
+.youtube-comment-text {
+    color: #fff;
+    font-size: 14px;
+    line-height: 1.4;
+    margin-bottom: 8px;
+    word-wrap: break-word;
+}
+
+.youtube-comment-actions {
+    margin-top: 8px;
+    color: #4a61e7ff;
+}
+
+.reply-button {
+    background: #ffff00;
+    border: 5px solid #ff0000;
+    color: #ffffff !important;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 15px 30px;
+    border-radius: 35px;
+    transition: all 0.3s ease;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    box-shadow: 0 8px 25px rgba(255, 255, 0, 0.8);
+    display: inline-block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative;
+    z-index: 1000;
+    animation: flash 1s infinite alternate;
+    text-shadow: 2px 2px 4px rgba(240, 227, 227, 0.8);
+}
+
+@keyframes flash {
+    0% {
+        background: #ffff00;
+        box-shadow: 0 8px 25px rgba(255, 255, 0, 0.8);
+    }
+    100% {
+        background: #ffff99;
+        box-shadow: 0 8px 35px rgba(255, 255, 0, 1);
+    }
+}
+
+.reply-button:hover {
+    background: #ffcc00;
+    border-color: #ff0000;
+    color: #000000 !important;
+    transform: translateY(-5px) scale(1.2);
+    box-shadow: 0 12px 35px rgba(255, 255, 0, 1);
+}
+
+.delete-button {
+    background: none;
+    border: none;
+    color: #ff4444;
+    font-size: 12px;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    font-weight: 500;
+    margin-left: 8px;
+}
+
+.delete-button:hover {
+    background: rgba(255, 68, 68, 0.1);
+    color: #ff4444;
+}
+
+.youtube-reply-form {
+    margin-top: 12px;
+    padding: 12px;
+    background: #2a2a2a;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+.youtube-reply-textarea {
+    width: 100%;
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 4px;
+    color: #ffffff;
+    padding: 8px;
+    font-size: 14px;
+    resize: none;
+    font-family: inherit;
+}
+
+.youtube-reply-textarea::placeholder {
+    color: #888;
+}
+
+.youtube-comment-textarea:focus {
+    outline: none;
+    border-color: #065fd4;
+}
+
+.reply-textarea {
+    background: #2a2a2a !important;
+    border: 3px solid #ff6b6b !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 15px rgba(255, 107, 107, 0.5) !important;
+    font-size: 16px !important;
+    padding: 12px !important;
+}
+
+.reply-textarea::placeholder {
+    color: #ff6b6b !important;
+    font-weight: 700 !important;
+    font-size: 14px !important;
+}
+
+.reply-textarea:focus {
+    border-color: #ff5252 !important;
+    box-shadow: 0 0 20px rgba(255, 107, 107, 0.7) !important;
+    background: #333333 !important;
+}
+
+/* Reply textarea specific styling */
+.youtube-comment-input-wrapper:has(.youtube-comment-textarea[placeholder*="reply"]) .youtube-comment-textarea {
+    background: #2a2a2a !important;
+    border: 2px solid #ff6b6b !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 10px rgba(255, 107, 107, 0.3) !important;
+}
+
+.youtube-comment-input-wrapper:has(.youtube-comment-textarea[placeholder*="reply"]) .youtube-comment-textarea::placeholder {
+    color: #ff6b6b !important;
+    font-weight: 600 !important;
+}
+
+.youtube-comment-input-wrapper:has(.youtube-comment-textarea[placeholder*="reply"]) .youtube-comment-textarea:focus {
+    border-color: #ff5252 !important;
+    box-shadow: 0 0 15px rgba(255, 107, 107, 0.5) !important;
+}
+
+.youtube-reply-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+    justify-content: flex-end;
+}
+
+/* Nested Replies Container */
+.youtube-replies-container {
+    margin-top: 16px;
+    padding-left: 48px;
+    border-left: 2px solid #333;
+}
+
+.youtube-reply-item {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+    padding: 8px 0;
+}
+
+.youtube-reply-item .youtube-comment-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.youtube-reply-item .youtube-comment-content {
+    flex: 1;
+}
+
+.youtube-reply-item .youtube-comment-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.youtube-reply-item .youtube-comment-author {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.youtube-reply-item .youtube-comment-author:hover {
+    text-decoration: underline;
+}
+
+.youtube-reply-item .youtube-comment-time {
+    color: #888;
+    font-size: 12px;
+}
+
+.youtube-reply-item .youtube-comment-text {
+    color: #fff;
+    font-size: 14px;
+    line-height: 1.4;
+    margin-bottom: 6px;
+}
+
+.youtube-reply-item .youtube-comment-actions {
+    margin-top: 6px;
+}
+
+.youtube-reply-cancel,
+.youtube-reply-submit {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    background: #1531be;
+    color: #cad0d6;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* Mobile Responsive Styles for Comments */
+@media (max-width: 1024px) {
+    .giantstreamCommentSection {
+        margin-top: 16px;
+        padding: 0 8px;
+    }
+    
+    .giantstreamCommentSectionTitle {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+    
+    .giantstreamSelfComment {
+        gap: 8px;
+        margin-bottom: 12px;
+    }
+    
+    .video_giantstreamSelfCommentProfile {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .addAComment {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .addAcommentInput {
+        height: 40px;
+        font-size: 15px;
+        padding: 8px 12px;
+        border-radius: 8px;
+        background: #1a1a1a;
+        border: 1px solid #333;
+        box-sizing: border-box;
+    }
+    
+    .addAcommentInput:focus {
+        border-color: #065fd4;
+        background: #2a2a2a;
+    }
+    
+    .cancelSubmitComment {
+        gap: 12px;
+        margin-top: 8px;
+    }
+    
+    .cancelComment {
+        padding: 6px 14px;
+        font-size: 14px;
+        border-radius: 16px;
+        min-height: 36px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .giantstreamOthersComments {
+        gap: 8px;
+    }
+    
+    .others_commentSection {
+        padding: 12px;
+        background: #1a1a1a;
+        border-radius: 8px;
+        margin-bottom: 8px;
+    }
+    
+    .others_commentSectionHeader {
+        gap: 8px;
+        margin-bottom: 6px;
+    }
+    
+    .channelName_comment {
+        font-size: 13px;
+    }
+    
+    .commentTimingOthers {
+        font-size: 12px;
+    }
+    
+    .otherCommentSectionComment {
+        margin-top: 6px;
+        font-size: 14px;
+        line-height: 1.3;
+    }
+    
+    /* YouTube Comments */
+    .youtube-comments-list {
+        margin-top: 16px;
+        padding: 0 8px;
+    }
+    
+    .youtube-comment-item {
+        padding: 10px;
+        margin-bottom: 12px;
+        border-radius: 8px;
+    }
+    
+    .youtube-comment-avatar {
+        width: 36px;
+        height: 36px;
+    }
+    
+    .youtube-comment-author {
+        font-size: 13px;
+    }
+    
+    .youtube-comment-time {
+        font-size: 11px;
+    }
+    
+    .youtube-comment-text {
+        font-size: 13px;
+        line-height: 1.3;
+    }
+    
+    .youtube-comment-textarea {
+        font-size: 14px;
+        padding: 8px 12px;
+        min-height: 80px;
+        border-radius: 8px;
+    }
+    
+    .youtube-comment-actions {
+        margin-top: 6px;
+        font-size: 13px;
+    }
+    
+    .reply-button {
+        font-size: 13px;
+        padding: 4px 8px;
+        border-radius: 4px;
+        min-height: 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .video {
+        padding: 12px;
+        margin-top: 48px;
+    }
+    
+    .giantstreamCommentSection {
+        margin-top: 12px;
+        padding: 0 4px;
+    }
+    
+    .giantstreamCommentSectionTitle {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+    
+    .giantstreamSelfComment {
+        gap: 6px;
+        margin-bottom: 10px;
+        padding: 8px;
+        background: #1a1a1a;
+        border-radius: 8px;
+    }
+    
+    .video_giantstreamSelfCommentProfile {
+        width: 28px;
+        height: 28px;
+    }
+    
+    .addAComment {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .addAcommentInput {
+        height: 36px;
+        font-size: 14px;
+        padding: 6px 10px;
+        border-radius: 6px;
+        background: #1a1a1a;
+        border: 1px solid #333;
+        box-sizing: border-box;
+    }
+    
+    .addAcommentInput:focus {
+        border-color: #065fd4;
+        background: #2a2a2a;
+    }
+    
+    .cancelSubmitComment {
+        gap: 8px;
+        margin-top: 6px;
+    }
+    
+    .cancelComment {
+        padding: 4px 12px;
+        font-size: 12px;
+        border-radius: 14px;
+        min-height: 32px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .giantstreamOthersComments {
+        gap: 6px;
+    }
+    
+    .others_commentSection {
+        padding: 8px;
+        background: #1a1a1a;
+        border-radius: 6px;
+        margin-bottom: 6px;
+    }
+    
+    .others_commentSectionHeader {
+        gap: 6px;
+        margin-bottom: 4px;
+    }
+    
+    .channelName_comment {
+        font-size: 12px;
+    }
+    
+    .commentTimingOthers {
+        font-size: 11px;
+    }
+    
+    .otherCommentSectionComment {
+        margin-top: 4px;
+        font-size: 13px;
+        line-height: 1.2;
+    }
+    
+    /* YouTube Comments */
+    .youtube-comments-list {
+        margin-top: 12px;
+        padding: 0 4px;
+    }
+    
+    .youtube-comment-item {
+        padding: 8px;
+        margin-bottom: 8px;
+        border-radius: 6px;
+    }
+    
+    .youtube-comment-avatar {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .youtube-comment-author {
+        font-size: 12px;
+    }
+    
+    .youtube-comment-time {
+        font-size: 10px;
+    }
+    
+    .youtube-comment-text {
+        font-size: 12px;
+        line-height: 1.2;
+    }
+    
+    .youtube-comment-textarea {
+        font-size: 13px;
+        padding: 6px 10px;
+        min-height: 70px;
+        border-radius: 6px;
+    }
+    
+    .youtube-comment-actions {
+        margin-top: 4px;
+        font-size: 12px;
+    }
+    
+    .reply-button {
+        font-size: 12px;
+        padding: 3px 6px;
+        border-radius: 3px;
+        min-height: 28px;
+    }
+    
+    .youtube-replies-container {
+        padding-left: 32px;
+        margin-top: 12px;
+    }
+    
+    .youtube-reply-item {
+        margin-bottom: 8px;
+        padding: 6px 0;
+    }
+    
+    .youtube-reply-item .youtube-comment-avatar {
+        width: 28px;
+        height: 28px;
+    }
+    
+    .youtube-reply-item .youtube-comment-author {
+        font-size: 12px;
+    }
+    
+    .youtube-reply-item .youtube-comment-time {
+        font-size: 11px;
+    }
+    
+    .youtube-reply-item .youtube-comment-text {
+        font-size: 13px;
+    }
+    
+    .reply-textarea {
+        font-size: 14px !important;
+        padding: 8px !important;
+    }
+    
+    .emoji-picker-container {
+        width: 280px;
+        right: -50px;
+    }
+    
+    .emoji-grid {
+        grid-template-columns: repeat(6, 1fr);
+    }
+    
+    .emoji-button {
+        font-size: 20px;
+        padding: 6px;
+    }
+}
+
+@media (max-width: 480px) {
+    .video {
+        padding: 8px;
+        margin-top: 44px;
+        flex-direction: column;
+    }
+    
+    .videoPostSection {
+        max-width: 100%;
+        width: 100%;
+    }
+    
+    .videoSuggestions {
+        max-width: 100%;
+        width: 100%;
+    }
+    
+    /* Make comment section full width */
+    .giantstreamCommentSection {
+        width: 100%;
+        max-width: 100%;
+        margin: 8px 0;
+        padding: 0 2px;
+    }
+    
+    .youtube-comments-list {
+        width: 100%;
+        max-width: 100%;
+        margin: 8px 0;
+        padding: 0 2px;
+    }
+    
+    .giantstreamCommentSectionTitle {
+        font-size: 14px;
+        margin-bottom: 8px;
+        padding: 0 4px;
+    }
+    
+    .giantstreamSelfComment {
+        gap: 4px;
+        margin-bottom: 8px;
+        padding: 6px;
+        background: #1a1a1a;
+        border-radius: 6px;
+    }
+    
+    .video_giantstreamSelfCommentProfile {
+        width: 24px;
+        height: 24px;
+    }
+    
+    .addAComment {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .addAcommentInput {
+        height: 32px;
+        font-size: 13px;
+        padding: 4px 8px;
+        border-radius: 4px;
+        background: #1a1a1a;
+        border: 1px solid #333;
+        box-sizing: border-box;
+        min-height: 44px;
+    }
+    
+    .addAcommentInput:focus {
+        border-color: #065fd4;
+        background: #2a2a2a;
+    }
+    
+    .cancelSubmitComment {
+        gap: 6px;
+        margin-top: 4px;
+    }
+    
+    .cancelComment {
+        padding: 3px 10px;
+        font-size: 11px;
+        border-radius: 12px;
+        min-height: 32px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        -webkit-tap-highlight-color: transparent;
+    }
+    
+    .giantstreamOthersComments {
+        gap: 4px;
+    }
+    
+    .others_commentSection {
+        padding: 6px;
+        background: #1a1a1a;
+        border-radius: 4px;
+        margin-bottom: 4px;
+    }
+    
+    .others_commentSectionHeader {
+        gap: 4px;
+        margin-bottom: 2px;
+    }
+    
+    .channelName_comment {
+        font-size: 11px;
+    }
+    
+    .commentTimingOthers {
+        font-size: 10px;
+    }
+    
+    .otherCommentSectionComment {
+        margin-top: 2px;
+        font-size: 12px;
+        line-height: 1.1;
+    }
+    
+    /* YouTube Comments */
+    .youtube-comments-list {
+        margin-top: 8px;
+        padding: 0 2px;
+    }
+    
+    .youtube-comment-item {
+        padding: 6px;
+        margin-bottom: 6px;
+        border-radius: 4px;
+    }
+    
+    .youtube-comment-avatar {
+        width: 28px;
+        height: 28px;
+    }
+    
+    .youtube-comment-author {
+        font-size: 11px;
+    }
+    
+    .youtube-comment-time {
+        font-size: 9px;
+    }
+    
+    .youtube-comment-text {
+        font-size: 11px;
+        line-height: 1.1;
+    }
+    
+    .youtube-comment-textarea {
+        font-size: 12px;
+        padding: 4px 8px;
+        min-height: 60px;
+        border-radius: 4px;
+    }
+    
+    .youtube-comment-actions {
+        margin-top: 2px;
+        font-size: 11px;
+    }
+    
+    .reply-button {
+        font-size: 11px;
+        padding: 2px 4px;
+        border-radius: 2px;
+        min-height: 28px;
+        -webkit-tap-highlight-color: transparent;
+    }
+    
+    .youtube-replies-container {
+        padding-left: 24px;
+        margin-top: 8px;
+    }
+    
+    .youtube-reply-item {
+        margin-bottom: 6px;
+        padding: 4px 0;
+    }
+    
+    .youtube-reply-item .youtube-comment-avatar {
+        width: 24px;
+        height: 24px;
+    }
+    
+    .youtube-reply-item .youtube-comment-author {
+        font-size: 11px;
+    }
+    
+    .youtube-reply-item .youtube-comment-time {
+        font-size: 10px;
+    }
+    
+    .youtube-reply-item .youtube-comment-text {
+        font-size: 12px;
+    }
+    
+    .reply-textarea {
+        font-size: 13px !important;
+        padding: 6px !important;
+        min-height: 50px !important;
+    }
+    
+    .emoji-picker-container {
+        width: 240px;
+        right: -30px;
+        top: -120px;
+    }
+    
+    .emoji-grid {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 2px;
+    }
+    
+    .emoji-button {
+        font-size: 18px;
+        padding: 4px;
+        min-height: 32px;
+        min-width: 32px;
+        -webkit-tap-highlight-color: transparent;
+    }
+    
+    .reply-button {
+        font-size: 11px;
+        padding: 2px 4px;
+        border-radius: 2px;
+        min-height: 28px;
+        -webkit-tap-highlight-color: transparent;
+    }
+    
+    .delete-button {
+        font-size: 10px;
+        padding: 3px 6px;
+        min-height: 28px;
+        -webkit-tap-highlight-color: transparent;
+    }
+}
+
+/* Touch-optimized comment interactions */
+@media (max-width: 768px) and (hover: none) {
+    .addAcommentInput {
+        appearance: none;
+        -webkit-appearance: none;
+        -webkit-tap-highlight-color: transparent;
+    }
+    
+    .cancelComment,
+    .reply-button,
+    .youtube-reply-cancel,
+    .youtube-reply-submit,
+    .delete-button {
+        -webkit-tap-highlight-color: transparent;
+        min-height: 44px;
+        transition: transform 0.1s ease;
+    }
+    
+    .cancelComment:active,
+    .reply-button:active,
+    .youtube-reply-cancel:active,
+    .youtube-reply-submit:active,
+    .delete-button:active {
+        transform: scale(0.95);
+    }
+    
+    .youtube-comment-item {
+        -webkit-tap-highlight-color: transparent;
+    }
+    
+    .youtube-comment-item:active {
+        background: #252525;
+        transition: background-color 0.1s ease;
+    }
+    
+    .others_commentSection {
+        -webkit-tap-highlight-color: transparent;
+    }
+    
+    .others_commentSection:active {
+        background: #252525;
+        transition: background-color 0.1s ease;
+    }
+    
+    .emoji-button {
+        -webkit-tap-highlight-color: transparent;
+    }
+    
+    .emoji-button:active {
+        background: rgba(255, 255, 255, 0.1);
+        transform: scale(0.9);
+    }
+}
+
+/* Performance optimizations */
+@media (max-width: 768px) {
+    .youtube-comments-list,
+    .giantstreamCommentSection {
+        transform: translateZ(0);
+        -webkit-transform: translateZ(0);
+        will-change: transform;
+    }
+    
+    .youtube-comment-item,
+    .others_commentSection {
+        transform: translateZ(0);
+        -webkit-transform: translateZ(0);
+        will-change: transform;
+    }
+}
+
+/* Accessibility comment styles */
+@media (max-width: 768px) {
+    .addAcommentInput:focus,
+    .youtube-comment-textarea:focus {
+        outline: 2px solid #065fd4;
+        outline-offset: 2px;
+    }
+    
+    .cancelComment:focus,
+    .reply-button:focus,
+    .youtube-reply-cancel:focus,
+    .youtube-reply-submit:focus,
+    .delete-button:focus {
+        outline: 2px solid #fff;
+        outline-offset: 2px;
+    }
+    
+    @media (prefers-contrast: high) {
+        .addAcommentInput,
+        .youtube-comment-textarea {
+            border: 2px solid #fff;
+        }
+        
+        .cancelComment,
+        .reply-button,
+        .youtube-reply-cancel,
+        .youtube-reply-submit,
+        .delete-button {
+            border: 2px solid #fff;
+        }
+        
+        .youtube-comment-item,
+        .others_commentSection {
+            border: 2px solid #fff;
+        }
+    }
+}
+
+/* Reduced motion for comments */
+@media (max-width: 768px) and (prefers-reduced-motion: reduce) {
+    .cancelComment,
+    .reply-button,
+    .youtube-reply-cancel,
+    .youtube-reply-submit,
+    .delete-button {
+        transition: none;
+    }
+    
+    .cancelComment:hover,
+    .cancelComment:active,
+    .reply-button:hover,
+    .reply-button:active,
+    .youtube-reply-cancel:hover,
+    .youtube-reply-cancel:active,
+    .youtube-reply-submit:hover,
+    .youtube-reply-submit:active,
+    .delete-button:hover,
+    .delete-button:active {
+        transform: none;
+    }
+    
+    .youtube-comment-item,
+    .others_commentSection {
+        transition: none;
+    }
+    
+    .youtube-comment-item:hover,
+    .youtube-comment-item:active,
+    .others_commentSection:hover,
+    .others_commentSection:active {
+        background: none;
+    }
+    
+    .emoji-button {
+        transition: none;
+    }
+    
+    .emoji-button:hover,
+    .emoji-button:active {
+        transform: none;
+        background: none;
+    }
+}
+
+.youtube-reply-cancel {
+    background: #666;
+    color: white;
+}
+
+.youtube-reply-cancel:hover {
+    background: #555;
+}
+
+.youtube-reply-submit {
+    background: #065fd4;
+    color: white;
+}
+
+.youtube-reply-submit:hover {
+    background: #0056b3;
+}

@@ -1,0 +1,352 @@
+.videoUpload{
+    padding-top: 56px;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #0f0f0f;
+    color: white;
+}
+.uploadBox{
+    width: 45%;
+    border-radius: 5px;
+    margin-top: 20px;
+    box-shadow: 0.5px 0.5px 8px white;
+    padding: 25px;
+}
+.uploadVideoTitle{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+}
+.uploadForm{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 30px;
+    align-items: center;
+
+}
+.form_group{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.form_group label{
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+}
+.form_input, .form_textarea, .form_file{
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 16px;
+    color: white;
+    box-sizing: border-box;
+    background-color: #222222;
+    border: 1px solid #444;
+    border-radius: 5px;
+    outline: none;
+}
+.form_input:focus, .form_textarea:focus, .form_file:focus{
+    border-color: #666;
+}
+.form_textarea{
+    resize: vertical;
+    min-height: 100px;
+}
+.form_select {
+    background-color: #222222 !important;
+    color: white !important;
+    border: 1px solid #444 !important;
+    border-radius: 5px !important;
+}
+.form_select .MuiOutlinedInput-root {
+    background-color: #222222 !important;
+    color: white !important;
+    border-color: #444 !important;
+}
+.form_select .MuiOutlinedInput-root:hover {
+    border-color: #666 !important;
+}
+.form_select .MuiOutlinedInput-root.Mui-focused {
+    border-color: #888 !important;
+}
+.form_select .MuiSelect-select {
+    color: white !important;
+    background-color: #222222 !important;
+}
+.form_select .MuiInputLabel-root {
+    color: #aaa !important;
+}
+.form_select .MuiInputLabel-root.Mui-focused {
+    color: white !important;
+}
+.form_select .MuiSvgIcon-root {
+    color: white !important;
+}
+.form_select .MuiMenuItem-root {
+    background-color: #333 !important;
+    color: white !important;
+}
+.form_select .MuiMenuItem-root:hover {
+    background-color: #555 !important;
+}
+.form_select .MuiMenuItem-root.Mui-selected {
+    background-color: #666 !important;
+    color: white !important;
+}
+.video_preview{
+    width: 100%;
+    max-width: 400px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+.uploadBtns{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 30px;
+}
+.uploadBtn-form{
+    padding: 10px 20px;
+    border: 1px solid;
+    font-weight: 500;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    text-decoration: none;
+    &:hover{
+        background-color: white;
+        color: black;
+    }
+}
+
+/* Mobile Responsive Styles */
+@media (max-width: 1024px) {
+    .uploadBox {
+        width: 60%;
+        padding: 20px;
+    }
+    
+    .uploadVideoTitle {
+        font-size: 24px;
+    }
+    
+    .uploadForm {
+        gap: 25px;
+        margin-top: 25px;
+    }
+    
+    .form_group {
+        gap: 6px;
+    }
+    
+    .form_group label {
+        font-size: 14px;
+    }
+    
+    .form_input, .form_textarea, .form_file {
+        padding: 10px 14px;
+        font-size: 14px;
+    }
+    
+    .uploadBtns {
+        gap: 20px;
+        margin-top: 25px;
+    }
+    
+    .uploadBtn-form {
+        padding: 8px 16px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .videoUpload {
+        padding-top: 48px;
+    }
+    
+    .uploadBox {
+        width: 85%;
+        margin-top: 15px;
+        padding: 15px;
+        border-radius: 8px;
+    }
+    
+    .uploadVideoTitle {
+        font-size: 20px;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .uploadVideoTitle img {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .uploadForm {
+        gap: 20px;
+        margin-top: 20px;
+    }
+    
+    .form_group {
+        gap: 5px;
+    }
+    
+    .form_group label {
+        font-size: 13px;
+    }
+    
+    .form_input, .form_textarea, .form_file {
+        padding: 8px 12px;
+        font-size: 13px;
+        border-radius: 6px;
+    }
+    
+    .form_textarea {
+        min-height: 80px;
+    }
+    
+    .video_preview {
+        max-width: 100%;
+        margin-top: 8px;
+    }
+    
+    .uploadBtns {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 20px;
+        width: 100%;
+    }
+    
+    .uploadBtn-form {
+        width: 100%;
+        padding: 12px;
+        font-size: 14px;
+        text-align: center;
+        border-radius: 6px;
+    }
+    
+    .uploadBtn-form:first-child {
+        background-color: #e21414;
+        border-color: #e21414;
+    }
+    
+    .uploadBtn-form:first-child:hover {
+        background-color: #cc0000;
+        color: white;
+    }
+}
+
+@media (max-width: 480px) {
+    .videoUpload {
+        padding-top: 44px;
+        min-height: 100vh;
+    }
+    
+    .uploadBox {
+        width: 95%;
+        margin: 10px;
+        padding: 12px;
+        border-radius: 6px;
+    }
+    
+    .uploadVideoTitle {
+        font-size: 18px;
+        gap: 8px;
+    }
+    
+    .uploadVideoTitle img {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .uploadForm {
+        gap: 15px;
+        margin-top: 15px;
+    }
+    
+    .form_group {
+        gap: 4px;
+    }
+    
+    .form_group label {
+        font-size: 12px;
+    }
+    
+    .form_input, .form_textarea, .form_file {
+        padding: 6px 10px;
+        font-size: 12px;
+        border-radius: 4px;
+    }
+    
+    .form_textarea {
+        min-height: 60px;
+    }
+    
+    .video_preview {
+        width: 100%;
+        height: auto;
+        max-height: 200px;
+        object-fit: contain;
+    }
+    
+    .uploadBtns {
+        gap: 10px;
+        margin-top: 15px;
+    }
+    
+    .uploadBtn-form {
+        padding: 10px;
+        font-size: 13px;
+        border-radius: 4px;
+    }
+    
+    .uploadBtn-form:first-child {
+        background-color: #e21414;
+        border-color: #e21414;
+    }
+    
+    .uploadBtn-form:first-child:hover {
+        background-color: #cc0000;
+        color: white;
+    }
+    
+    .uploadBtn-form:last-child {
+        background-color: #666;
+        border-color: #666;
+    }
+    
+    .uploadBtn-form:last-child:hover {
+        background-color: #555;
+        color: white;
+    }
+}
+
+/* Touch-friendly improvements for mobile */
+@media (max-width: 768px) and (hover: none) {
+    .form_input, .form_textarea, .form_file {
+        min-height: 44px; /* iOS touch target size */
+    }
+    
+    .uploadBtn-form {
+        min-height: 44px; /* iOS touch target size */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .form_select .MuiSelect-select {
+        min-height: 44px; /* iOS touch target size */
+    }
+}
